@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Saved models (reproducible via `python -m src.train --save-models`)
+models/*.joblib
+models/*.pkl
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

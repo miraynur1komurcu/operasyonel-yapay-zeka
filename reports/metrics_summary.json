@@ -1,0 +1,138 @@
+{
+  "project": "Operasyonel Yapay Zeka",
+  "datasets": {
+    "restaurant_tip": {
+      "meta": {
+        "name": "restaurant_tip",
+        "title": "Restoran Bahşiş Durumu",
+        "filename": "O01_Restoran_Bahsis.csv",
+        "target": "high_tip",
+        "task": "classification",
+        "shape": [
+          244,
+          7
+        ],
+        "feature_count_after_encoding": 8,
+        "missing_values": 0,
+        "class_distribution": {
+          "0": 135,
+          "1": 109
+        }
+      },
+      "best_model": "Logistic Regression",
+      "results": [
+        {
+          "Model": "Logistic Regression",
+          "Accuracy": 0.6327,
+          "F1": 0.5909,
+          "CV_F1_Mean": 0.4768,
+          "CV_F1_Std": 0.0873
+        },
+        {
+          "Model": "Random Forest",
+          "Accuracy": 0.5918,
+          "F1": 0.5238,
+          "CV_F1_Mean": 0.473,
+          "CV_F1_Std": 0.0547
+        },
+        {
+          "Model": "KNN (k=7)",
+          "Accuracy": 0.551,
+          "F1": 0.4762,
+          "CV_F1_Mean": 0.4511,
+          "CV_F1_Std": 0.0636
+        }
+      ],
+      "figure": "reports/figures/restaurant_tip_comparison.png"
+    },
+    "firm_investment": {
+      "meta": {
+        "name": "firm_investment",
+        "title": "Firma Yatırım Tutarı",
+        "filename": "O02_Firma_Yatirim_Tutari.csv",
+        "target": "invest",
+        "task": "regression",
+        "shape": [
+          220,
+          3
+        ],
+        "feature_count_after_encoding": 2,
+        "missing_values": 0,
+        "target_summary": {
+          "mean": 133.31,
+          "median": 52.36,
+          "max": 1486.7
+        }
+      },
+      "best_model": "Random Forest Regressor",
+      "results": [
+        {
+          "Model": "Random Forest Regressor",
+          "MAE": 29.77,
+          "R2": 0.9478,
+          "CV_R2_Mean": 0.7441,
+          "CV_R2_Std": 0.1198
+        },
+        {
+          "Model": "Linear Regression",
+          "MAE": 41.89,
+          "R2": 0.9306,
+          "CV_R2_Mean": 0.7474,
+          "CV_R2_Std": 0.155
+        },
+        {
+          "Model": "Ridge Regression",
+          "MAE": 41.71,
+          "R2": 0.9247,
+          "CV_R2_Mean": 0.7498,
+          "CV_R2_Std": 0.1474
+        }
+      ],
+      "figure": "reports/figures/firm_investment_regression.png"
+    },
+    "school_achievement": {
+      "meta": {
+        "name": "school_achievement",
+        "title": "Okul Başarı Durumu",
+        "filename": "O03_Okul_Basari.csv",
+        "target": "high_achievement",
+        "task": "classification",
+        "shape": [
+          303,
+          9
+        ],
+        "feature_count_after_encoding": 8,
+        "missing_values": 0,
+        "class_distribution": {
+          "0": 165,
+          "1": 138
+        }
+      },
+      "best_model": "Logistic Regression",
+      "results": [
+        {
+          "Model": "Logistic Regression",
+          "Accuracy": 0.8852,
+          "F1": 0.8679,
+          "CV_F1_Mean": 0.8118,
+          "CV_F1_Std": 0.0363
+        },
+        {
+          "Model": "Random Forest",
+          "Accuracy": 0.8852,
+          "F1": 0.8679,
+          "CV_F1_Mean": 0.8179,
+          "CV_F1_Std": 0.0523
+        },
+        {
+          "Model": "HistGradientBoosting",
+          "Accuracy": 0.8689,
+          "F1": 0.8571,
+          "CV_F1_Mean": 0.765,
+          "CV_F1_Std": 0.0423
+        }
+      ],
+      "figure": "reports/figures/school_achievement_comparison.png"
+    }
+  }
+}
